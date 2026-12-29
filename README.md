@@ -22,22 +22,25 @@ These estimates are observational associations, not identified causal effects. M
 
 ## Files
 
-- [`analysis/ECO4422_Project.Rmd`](analysis/ECO4422_Project.Rmd): original finalized R Markdown analysis **unchanged**.
+- [`analysis/ECO4422_Project.Rmd`](analysis/ECO4422_Project.Rmd): R Markdown analysis.
 - [`analysis/ECO4422_Project.html`](analysis/ECO4422_Project.html): rendered analysis output.
 - [`report/Part3_Report.pdf`](report/Part3_Report.pdf): Part 3 report.
 - [`report/Part3_Report.tex`](report/Part3_Report.tex): editable LaTeX source.
 - [`figures/figure1_raw_fatalities.pdf`](figures/figure1_raw_fatalities.pdf): raw fatality figure.
-- [`data/source/`](data/source/): original BAAD `.sav` and both NAG support `.csv` data files.
 
-## Reproducibility notes
+## Data
 
-The three original source datasets are included under `data/source/`. Their dimensions correspond to the analysis: BAAD has **395 organizations and 19 variables** (as recorded in the finalized R Markdown), while each NAG support CSV has **6,910 observations** (15 active-support variables; 14 de facto-support variables). The source files have not been altered; only their downloaded filenames have been simplified.
+The source data is not included in this repository because its redistribution terms were not confirmed.
 
-The finalized `.Rmd` is intentionally **unchanged** and still references absolute macOS paths for the original data. To reproduce on another computer, configure the input paths in a local copy to point to `data/source/`. The notebook creates an `outputs/` directory for generated artifacts. The bundled rendered HTML is a snapshot of the finalized analysis.
+| Save as | Source |
+|---|---|
+| `data/source/BAAD_Database.sav` | [BAAD 1 lethality data, 1998-2005 (START)](https://www.start.umd.edu/data-tools/big-allied-and-dangerous-baad-database-1-lethality-data-1998-2005) |
+| `data/source/Monadic_Rebel_Group_active_support.csv` | NAG dataset, Dangerous Companions Project (Belgin San-Akca) |
+| `data/source/Monadic_Rebel_Group_defacto_support.csv` | NAG dataset, Dangerous Companions Project (Belgin San-Akca) |
 
-**Public-data rights:** Before publishing this repository publicly, confirm that the licenses or terms for BAAD and the NAG data permit redistribution. If not, remove `data/source/` from the public GitHub repository and provide data acquisition instructions instead. The original sources were supplied for the course submission; their redistribution rights were not established.
+## Reproducing the analysis
 
-The Part 3 PDF currently contains unresolved bibliography citation markers; the `.bib` file from the Overleaf project was not provided.
+Save the three files under the names above, then knit `analysis/ECO4422_Project.Rmd`. It writes its tables, figures and models to `analysis/outputs/`. The included HTML is a rendered copy of the finished analysis.
 
 ## Authorship
 

@@ -49,11 +49,11 @@ The project was configured to store generated tables, figures, processed dataset
 
 ```{r}
 BAAD_raw <- read_sav(
-  "/Users/katelynmccullough/Library/CloudStorage/OneDrive-FloridaPolytechnicUniversity/Florida Polytechnic University/Econometrics/ECO4422_Project/BAAD_Files/BAAD_Database.sav"
+  "../data/source/BAAD_Database.sav"
 )
 
-active_raw <- read.csv("~/Downloads/Monadic_Rebel_Group_active_support.csv", sep = ";")
-passive_raw <- read.csv("~/Downloads/Monadic_Rebel_Group_defacto_support.csv", sep = ";")
+active_raw <- read.csv("../data/source/Monadic_Rebel_Group_active_support.csv", sep = ";")
+passive_raw <- read.csv("../data/source/Monadic_Rebel_Group_defacto_support.csv", sep = ";")
 
 # Check imported dimensions
 dim(BAAD_raw)
